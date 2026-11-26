@@ -1,0 +1,20 @@
+{
+  "name": "kellerai-weekly-bot-upgrade-reviewer",
+  "interface": {
+    "displayName": "KellerAI: Weekly Bot Upgrade Reviewer"
+  },
+  "plugins": [
+    {
+      "name": "weekly-bot-upgrade-reviewer",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

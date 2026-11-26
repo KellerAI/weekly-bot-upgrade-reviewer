@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "weekly-bot-upgrade-reviewer",
+  "version": "0.1.0",
+  "description": "Evidence-backed upgrades for your agent's skills, never auto-applied. Reads the outcome logs you point to and proposes exact, cited edits to your agent's instructions and skills, one decision at a time. Skills only; no tools, hooks, scripts or telemetry.",
+  "author": {
+    "name": "KellerAI",
+    "url": "https://kellerai.io"
+  },
+  "homepage": "https://kellerai.io",
+  "repository": "https://github.com/KellerAI/weekly-bot-upgrade-reviewer",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agents",
+    "skills",
+    "review",
+    "self-improvement",
+    "evidence"
+  ]
+}
