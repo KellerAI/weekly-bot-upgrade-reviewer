@@ -28,7 +28,7 @@ Install lines pin the release payload commit. It holds every file the plugin loa
 Hermes Agent:
 
 ```bash
-hermes plugins install KellerAI/weekly-bot-upgrade-reviewer --ref <release-sha> --no-enable
+hermes plugins install KellerAI/weekly-bot-upgrade-reviewer --ref d317a3a815686a4163703de08c39e8928b633ada --no-enable
 hermes plugins enable weekly-bot-upgrade-reviewer
 ```
 
@@ -37,7 +37,7 @@ Portable packages stay disabled until you enable them, and enabling takes effect
 OpenAI Codex:
 
 ```bash
-codex plugin marketplace add KellerAI/weekly-bot-upgrade-reviewer --ref <release-sha>
+codex plugin marketplace add KellerAI/weekly-bot-upgrade-reviewer --ref d317a3a815686a4163703de08c39e8928b633ada
 codex plugin add weekly-bot-upgrade-reviewer@kellerai-weekly-bot-upgrade-reviewer
 ```
 
