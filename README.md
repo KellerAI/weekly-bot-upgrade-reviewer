@@ -23,6 +23,8 @@ Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the
 
 ## Install
 
+Install lines pin the release payload commit. It holds every file the plugin loads; the `v0.1.0` tag adds only this pin to the README and the changelog.
+
 Hermes Agent:
 
 ```bash
@@ -30,9 +32,18 @@ hermes plugins install KellerAI/weekly-bot-upgrade-reviewer --ref <release-sha> 
 hermes plugins enable weekly-bot-upgrade-reviewer
 ```
 
-Portable packages stay disabled until you enable them. Once enabled, the skills appear as `weekly-bot-upgrade-reviewer:get-started` and `weekly-bot-upgrade-reviewer:run-review`.
+Portable packages stay disabled until you enable them, and enabling takes effect on your next session. Hermes namespaces portable skills by plugin. On Hermes 0.22 they load as `agent-plugin-weekly-bot-upgrade-reviewer-92ec2a15:get-started`, `agent-plugin-weekly-bot-upgrade-reviewer-92ec2a15:run-review`.
 
-OpenAI Codex or the ChatGPT desktop app: this repository ships a marketplace file at `.agents/plugins/marketplace.json`. Add the repository as a plugin marketplace and install `weekly-bot-upgrade-reviewer`.
+OpenAI Codex:
+
+```bash
+codex plugin marketplace add KellerAI/weekly-bot-upgrade-reviewer --ref <release-sha>
+codex plugin add weekly-bot-upgrade-reviewer@kellerai-weekly-bot-upgrade-reviewer
+```
+
+`codex plugin add` enables the plugin when it installs it. `codex plugin remove weekly-bot-upgrade-reviewer@kellerai-weekly-bot-upgrade-reviewer` uninstalls it and keeps the marketplace. Skills load in Codex as `weekly-bot-upgrade-reviewer:get-started`, `weekly-bot-upgrade-reviewer:run-review`. The ChatGPT desktop app reads the same `.agents/plugins/marketplace.json` format according to OpenAI's plugin documentation; it has not been tested separately here.
+
+Tested on 2026-11-26 with Hermes Agent 0.22.0 and Codex 0.166.0: pinned install, `hermes plugins validate` and `doctor`, enable and disable, skill loading on both hosts, and removal of the Codex plugin.
 
 ## Skills
 
