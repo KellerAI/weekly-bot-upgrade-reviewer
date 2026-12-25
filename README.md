@@ -19,7 +19,7 @@ Agent: Agent: inbox  |  Evidence read: notes/inbox-agent.md (Nov 2 to Nov 23)
 
 Illustrative transcript, not a recorded run. A recorded demo replaces it before the first release.
 
-Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: one `plugin.json` and two skills.
+Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: a root `plugin.json` and two skills.
 
 ## Install
 
@@ -63,6 +63,12 @@ Tested on 2026-11-26 with Hermes Agent 0.22.0 and Codex 0.166.0: pinned install,
 - Skills only: no tools, hooks, MCP servers, scripts, compiled binaries, stored credentials or telemetry.
 - No network calls of its own. The optional technique scan uses your host's web access, if you have it enabled, and cites every page with its date.
 - Model calls are your host's own; the plugin adds none.
+
+## Privacy, Support, and Claude Directory
+
+This skills-only plugin complies with Section 1.E of the [Anthropic Software Directory Policy](https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy). It runs locally inside your assistant, makes zero network calls to KellerAI servers, and collects zero conversation or prompt data.
+
+[Support](https://kellerai.io/contact) | [Privacy Policy](https://kellerai.io/privacy)
 
 ## Honest limits
 
