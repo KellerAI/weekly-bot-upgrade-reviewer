@@ -1,0 +1,20 @@
+{
+  "name": "weekly-bot-upgrade-reviewer",
+  "version": "0.1.0",
+  "description": "Review weekly agent skill, prompt, and workflow changes with evidence-backed upgrade recommendations.",
+  "author": {
+    "name": "Keller AI, Inc."
+  },
+  "homepage": "https://github.com/KellerAI/weekly-bot-upgrade-reviewer",
+  "repository": "https://github.com/KellerAI/weekly-bot-upgrade-reviewer",
+  "privacyPolicyUrl": "https://kellerai.io/privacy",
+  "supportUrl": "https://kellerai.io/contact",
+  "license": "Apache-2.0",
+  "keywords": [
+    "review",
+    "agents",
+    "audit",
+    "governance",
+    "skills"
+  ]
+}
